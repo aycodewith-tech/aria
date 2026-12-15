@@ -64,7 +64,7 @@ python3 app.py --connect 5555
 ```sh
 python3 win.py --web            # Windows
 python3 mac.py --web            # macOS
-python3 lin.py --web            # Linux
+python3 pc.py --web            # Linux
 ```
 
 The same flags (`--web`, `--headless --input "..."`, `--selftest`) are accepted
