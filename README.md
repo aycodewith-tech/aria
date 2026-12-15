@@ -16,7 +16,7 @@ Everything lives in one file per platform.
 
 | Platform | Entry point | Notes |
 | --- | --- | --- |
-| Android 11+ (API 30+) | `app.py` | Runs inside [Termux](https://f-droid.org/packages/com.termux/); root or wireless ADB |
+| Android 11+ (API 30+) | `android.py` | Runs inside [Termux](https://f-droid.org/packages/com.termux/); root or wireless ADB |
 | Windows | `win.py` | Runs natively on the host |
 | macOS | `mac.py` | Runs natively on the host |
 | Linux | `lin.py` | Runs natively on the host |
@@ -52,11 +52,11 @@ playwright install chromium
 ### Android
 
 ```sh
-python3 app.py --web            # start the local web UI (opened in the browser)
-python3 app.py --headless --input "open settings and tell me the battery level"
-python3 app.py --selftest       # offline self-test, no device needed
-python3 app.py --pair 12345 654321   # pair, then:
-python3 app.py --connect 5555
+python3 android.py --web            # start the local web UI (opened in the browser)
+python3 android.py --headless --input "open settings and tell me the battery level"
+python3 android.py --selftest       # offline self-test, no device needed
+python3 android.py --pair 12345 654321   # pair, then:
+python3 android.py --connect 5555
 ```
 
 ### Windows, macOS and Linux
