@@ -35,7 +35,7 @@ playwright install chromium
 ```
 ---
 
-## Running
+## Running Android
 
 ```sh
 python3 app.py --web            # start the local web UI (opened in the browser)
@@ -43,6 +43,14 @@ python3 app.py --headless --input "open settings and tell me the battery level"
 python3 app.py --selftest       # offline self-test, no device needed
 python3 app.py --pair 12345 654321   # pair, then:
 python3 app.py --connect 5555
+```
+## Running Other OS
+
+```sh
+python3 mac.py --web            # start the local web UI (opened in the browser)
+python3 win.py --web            # start the local web UI (opened in the browser)
+python3 lin.py --web            # start the local web UI (opened in the browser)
+
 ```
 
 The web UI opens in your browser automatically and installs a shortcut the
