@@ -7,7 +7,7 @@ the screen, taps, types, launches apps, sends SMS and runs device commands
 through either **root** (`su`) or **wireless debugging ADB**, and it asks for
 confirmation before doing anything that could harm the device.
 
-Everything lives in one file: `app.py`.
+Everything lives in one file.
 
 ## Requirements
 
