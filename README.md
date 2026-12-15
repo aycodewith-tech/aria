@@ -1,4 +1,4 @@
-# Arial — Android AI Agent Automation
+# Aria — Android AI Agent Automation
 
 A single-file AI agent that drives an Android device through Termux. It reads
 the screen, taps, types, launches apps, sends SMS and runs device commands
