@@ -1,4 +1,4 @@
-![aria logo](./logo.png)
+![aria logo](./logo-512.png)
 
 # Aria — Android AI Agent Automation
 
