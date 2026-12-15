@@ -16,6 +16,23 @@ Everything lives in one file: `app.py`.
 - Optional, for SMS / notifications / clipboard: `pkg install termux-api`
   plus the Termux:API app from F-Droid.
 
+  ---
+## Installation
+
+```bash
+git clone https://github.com/aycodewith-tech/aria.git
+cd aria
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt   # or: pip install requests
+
+# Optional extras
+pip install aiohttp beautifulsoup4 playwright
+playwright install chromium
+```
+---
+
 ## Running
 
 ```sh
