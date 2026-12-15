@@ -1,3 +1,5 @@
+![aria logo](./logo.png)
+
 # Aria — Android AI Agent Automation
 
 A single-file AI agent that drives an Android device through Termux. It reads
